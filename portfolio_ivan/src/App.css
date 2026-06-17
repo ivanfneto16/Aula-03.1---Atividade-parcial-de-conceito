@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #f8f5f1;
+  color: #222;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #5b3d27;
+}
+
+.logo span {
+  color: #c48a3a;
+}
+
+nav {
+  border-top: 2px solid #c48a3a;
+  padding-top: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav span {
+  color: #222;
+  font-weight: 500;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav span:hover {
+  color: #c48a3a;
+}
+
+.hero {
+  margin-top: 75px;
+  min-height: 75vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://cavalus.com.br/wp-content/uploads/2023/01/Vaquejada-fecha-2022-com-aumento-de-provas-chanceladas-pela-associacao-da-modalidade-ABVAQ-2.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #c48a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #a56f2a;
+}
+
+section {
+  padding: 70px 10%;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #5b3d27;
+  font-size: 2.2rem;
+  font-family: "Playfair Display", serif;
+}
+
+.sobre p,
+.noticia p {
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 18px;
+}
+
+.card-info span {
+  color: #c48a3a;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.card-info h3 {
+  margin: 8px 0;
+  color: #5b3d27;
+}
+
+.numeros {
+  background: #5b3d27;
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.numero h3 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.noticias {
+  background: white;
+}
+
+.noticia {
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.noticia h3 {
+  color: #5b3d27;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.galeria-grid img:hover {
+  transform: scale(1.03);
+}
+
+footer {
+  background: #3a2618;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+  font-family: "Playfair Display", serif;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+
+  .numeros {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
